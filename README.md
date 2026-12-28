@@ -8,6 +8,9 @@ file inventories exported from Archiware P5 Archive. It helps answer:
 This public repository is for application testing and documentation only. It
 does not contain the application source code.
 
+Version 0.40 (build 67) is available as a [pre-release for testing](RELEASE_BLURB_0.40_BUILD_67.md).
+It fixes Restore Folder on P5 8.0.6.
+
 The documentation covers version 0.39 (build 64). Check the
 Releases page for the version number of the latest downloadable pre-release.
 
@@ -101,6 +104,7 @@ in the User Guide. Restoring an individual file is not yet supported.
 - [Illustrated Workflow Guide PDF](P5_ARCHIVE_BROWSER_ILLUSTRATED_WORKFLOW_GUIDE.pdf)
 - [Tester Notes](TESTER_NOTES.md)
 - [Pre-release Notes](RELEASE_NOTES.md)
+- [Build 67 GitHub Release Blurb](RELEASE_BLURB_0.40_BUILD_67.md)
 - [Build 64 GitHub Release Blurb](RELEASE_BLURB_0.39_BUILD_64.md)
 - [Build 63 GitHub Release Blurb](RELEASE_BLURB_0.38_BUILD_63.md)
 - [Build 56 GitHub Release Blurb](RELEASE_BLURB_0.37_BUILD_56.md)
