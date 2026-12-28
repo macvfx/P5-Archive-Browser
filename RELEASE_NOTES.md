@@ -1,6 +1,10 @@
 # P5 Archive Browser — Pre-release Notes
 
-> **Current pre-release: 0.39 (build 64).** See
+> **For testing: 0.40 (build 67).** See
+> [`RELEASE_BLURB_0.40_BUILD_67.md`](RELEASE_BLURB_0.40_BUILD_67.md): Restore Folder works with
+> P5 8.0.6.
+>
+> **Latest release: 0.39 (build 64).** See
 > [`RELEASE_BLURB_0.39_BUILD_64.md`](RELEASE_BLURB_0.39_BUILD_64.md): a layout fix in
 > Catalog Tools. The substance is in 0.38 (build 63) —
 > [`RELEASE_BLURB_0.38_BUILD_63.md`](RELEASE_BLURB_0.38_BUILD_63.md) — compacting the
