@@ -1,7 +1,6 @@
-# P5 Archive Browser 0.40 (build 67), pre-release
+# P5 Archive Browser 0.40 (build 67)
 
-Restore Folder works with P5 8.0.6. This is a pre-release for testing. Build 64 of 0.39 stays the
-latest release.
+Restore Folder works with P5 8.0.6.
 
 ## Fixed
 
@@ -19,7 +18,7 @@ latest release.
 - If a restore job is cancelled in P5's own interface, Browser can go on watching for up to an
   hour, because P5 no longer lists the job. Check P5's job list.
 
-## What to test
+## To check after updating
 
 - Restore a small folder from a P5 8.0.6 server, and check that every file arrives.
 - Restore from an older P5 server, if you have one.

@@ -1,6 +1,6 @@
 # P5 Archive Browser
 
-P5 Archive Browser is a pre-release macOS application for searching and browsing
+P5 Archive Browser is a macOS application, in beta, for searching and browsing
 file inventories exported from Archiware P5 Archive. It helps answer:
 
 > Which archive tape contains this file or project?
@@ -8,14 +8,11 @@ file inventories exported from Archiware P5 Archive. It helps answer:
 This public repository is for application testing and documentation only. It
 does not contain the application source code.
 
-Version 0.40 (build 67) is available as a [pre-release for testing](RELEASE_BLURB_0.40_BUILD_67.md).
-It fixes Restore Folder on P5 8.0.6.
+The latest version is 0.40 (build 67), which fixes Restore Folder on P5 8.0.6. See
+[its notes](RELEASE_BLURB_0.40_BUILD_67.md) and the
+[Releases page](https://github.com/macvfx/P5-Archive-Browser/releases/latest).
 
-The documentation covers version 0.39 (build 64). Check the
-Releases page for the version number of the latest downloadable pre-release.
-
-**This pre-release includes the app's first operation that writes to the P5
-server:** restoring a whole tape folder's subtree directly from P5 (added in
+**The app can write to the P5 server in one way:** restoring a whole tape folder's subtree directly from P5 (added in
 build 37). It's off by default — see
 [What testers can do](#what-testers-can-do) and the
 [User Guide](USER_GUIDE.md) before enabling it. Build 38 was a packaging fix
@@ -34,7 +31,7 @@ reporting a false result. See [Pre-release Notes](RELEASE_NOTES.md).
 ## Download and install
 
 1. Open this repository's **Releases** page and download
-   `P5 Archive Browser.dmg` from the pre-release Assets section.
+   `P5 Archive Browser.dmg` from the release's Assets section.
 2. Open the DMG.
 3. Drag **P5 Archive Browser.app** to the Applications folder.
 4. Eject the DMG, then open the app from Applications.
